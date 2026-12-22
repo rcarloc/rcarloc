@@ -2,7 +2,7 @@
 
 Free browser-based CSV/JSON explorers, Python CLIs, n8n Slack templates, and scheduled pay-per-event Apify Actors built on official public JSON feeds.
 
-**[Browse All Tools & API Guides → rcarloc.github.io](https://rcarloc.github.io/)**
+**[Browse All Tools & API Guides → rcarloc.github.io](https://rcarloc.github.io/)** · **[Daily AI Startup Salaries Dataset (3,513 jobs, 2,324 salaries) →](https://rcarloc.github.io/ai-startup-salaries-live/)**
 
 ## Free Browser Explorers & Apify Actors
 
